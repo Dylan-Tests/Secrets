@@ -84,6 +84,8 @@ bitbucket_client_id= 'rybTmS5KpeFKU4FxVy'
 browserstack_access_key = "qg7XLHHoeir6aYaiCqKk"
 # BrowserStack Username
 browserstack_username = "a_SXrfViP31sM"
+# Buildkite API token
+buildkite_api_token = "bkua_qsalboiaxe4jjdizpvaoek8p0gq5c803r06uqknn"
 # Clojars API token
 clojars_api_token = "CLOJARS_6be7c956ed9581f44c386d3e469ff20c3e4eeb47c83342cfa360f04b435e"
 # Cohere API key
@@ -117,14 +119,20 @@ docker_swarm_unlock_key = "SSWMKEY-1-+HMvcXfTsWQr154/R2CXn5zg1VRvvpBUzVNQHVlYmig
 dockerhub_access_token = "dckr_pat_E1TTZ4YxkjHLcGZMt2Z1-a0hTzE"
 # Dockerhub username
 dockerhub_username = "myusername1234"
+# Doppler Audit Token
+doppler_audit_token = "dp.audit.bzaoXAlHLnHkbQRfdqvSFuiugC6m2QYCsSOhzfZh08"
 # Doppler CLI Token
 doppler_cli_token = "dp.ct.Hz53zCklAAldpZywPRaXPaaYlABB1HOrKgtvyhLG"
 # Doppler Personal Token
 doppler_personal_token = "dp.pt.SM9IkgP9n3UdOCiW2m6iLnGIS9rEKUM9X1kwiUSv"
 # Doppler SCIM Token
 doppler_scim_token = "dp.scim.IcgO4od2ONhDCys8tELOouUK9RSDCevePjks0ymo"
+# Doppler Service Account Token
+doppler_service_account_token = "dp.sa.yrknbIpeaKFC0RQxtNR6CByO7vQtR12XkdIh60T35x"
 # Doppler Service Token
 doppler_service_token = "dp.st.prd.5iSgsylLUh1V8gWGbwbWbO8SHSxs3wkdkYAYE3Ik"
+# Doppler Service Token
+doppler_service_token_stg = "dp.st.stg.sal7OXBQDLupAPK8tp9kJuUS1vC7rgsXwhenWT34W6"
 # Dropbox access token
 dropbox_access_token = "sl.Bia6AMXdKF_m63pGFYe9Yuxgb48UyThPXKPxZaW-6zfqus08ZCcVf8ptT8m61zSk3qi_wMEMADO1J9Eyzz-Z5DaKH7P1yRuTqX6VgStdAzV-OPSzcvFnl1jPilpe69aFmUDXK28"
 # DroneCI api secret
@@ -241,6 +249,10 @@ ionic_personal_access_token = "ion_YfXkouFxPt4X9YfvFmplWIUxo1JW7VVPredK0LHyJx"
 jdbc_password = "B95267B8-7667-4505-94B0-945afa0469da"
 # JFrog Artifactory API Key
 jfrog_artifactory_api_key = "AKCp8oiHHT23xDyNaasrn3wwu1oXsHE4vdkDkudiGZU723EpM6KpNM3zEkan6ntKnfypWcFuZ"
+# LangSmith personal access token
+langsmith_personal_access_token = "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"
+# LangSmith service key
+langsmith_service_key = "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"
 # Launchdarkly
 launchdarkly='api-dd8ce121-cd11-401c-be02-322b7362111d'
 # LaunchDarkly Mobile SDK Key
@@ -308,10 +320,14 @@ okta_client_id = "0oaq5duedN0lmmT143i4"
 okta_client_secret = "3Be9-tDiFMDp6kYdmQDsbUFEVy7K2_wb0lsje2vw"
 # OpenAI API key
 openai_api_key = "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"
+# OpenRouter API key
+openrouter_api_key = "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"
 # PagerDuty API key
 pagerduty_api_key = "u+oxrWGYi3J1kyzeHT8w"
 # Paypal Braintree
 paypal_braintree = "access_token$production$6a6fg5yop91h1a36$03a9w9p9d5gf10gn5u4kl6il54w6e1g6"
+# Paystack secret key
+paystack_secret_key = "sk_live_7mr1m5AIwhwRuCtSTttf92VjNYTgqWJnkdagcKsO"
 # PGP private key
 """-----BEGIN PGP PRIVATE KEY BLOCK-----
 Version: Keybase OpenPGP v1.0.0
@@ -409,6 +425,8 @@ pypi_upload_token = "pypi-AgEIcHlwaS5vcmcCJDhmYTNhZDI3LTVlMDgtNDM3Mi1hMTRhLTU0OW
 prefect_key = "pnu_473ax9mdi5larwiwk7k16turpxdh5kuyir0u"
 # RapidAPI API key
 rapidapi_api_key = "62dfadc327mshb9b3e7916775df3p175713jsne9f3a1b7841e"
+# Razorpay key ID
+razorpay_key_id = "rzp_live_AmshPeEL3ND8Nb"
 # RSA private key
 """-----BEGIN RSA PRIVATE KEY-----
 MIIBOgIBAAJBAMaNrMhdbGZ8Ugi3j2B/XPVtYnQWrZ6C3qlr/kMNnZ+KvtbiwkVB
@@ -439,6 +457,18 @@ sendgrid_api_token = "SG._BDiPdseRvql22T5oOAv6Q.uWNNWdT2QFvRJmbQQ3oiWX4JYvG1AFTD
 sentry_organization_token = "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"
 # Sentry token
 sentry_token = "216a49647b2b1e3d9e05fe9ac2b5a6ec0bbc7679e64befeca4c493fa5c0fef2c"
+# Sentry user token
+sentry_user_token = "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"
+# Shippo live API token
+shippo_live_api_token = "shippo_live_3abcecab8524ae9fe6ca5523f88ff25d47792c51"
+# Shippo test API token
+shippo_test_api_token = "shippo_test_0d2653cd54bba155cbfe068044f1e1497d1ba02b"
+# Shopify access token
+shopify_access_token = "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"
+# Shopify private app password
+shopify_private_app_password = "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"
+# Shopify shared secret
+shopify_shared_secret = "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"
 # SingleStore license key
 singlestore_license_key = "BDEzOTE0OTljZTg4NzQ5NDc4ZmE3ODNkMjNkZmZlZDI2AAAAAAAAAAAEAAAAAAAAACgwNgIZAJrWB8lVeT3hlcXJCxG+xQZ+/0Br1DtjrwIZAOlhZmWqDwPGDwW5+tXAYk5kqvzTwoZJlw=="
 # Slack App Configuration Refresh Token
@@ -569,6 +599,8 @@ zap_api_key = "g3v0uyj8l79mspcaqdubpzxg3d"
 zendesk_api_token = "upR55Gs7abCX3fH5yCe42627utuMwgkMSBGHOw14"
 # Zendesk client ID
 zendesk_client_id = "test@gmail.com"
+# Zoho OAuth token
+zoho_refresh_token = "1000.3099f383d3ba793db3928b889b48d187.4873626b9c27e324b5c8a7f724efe67c"
 
 password = "hgduiuhkj6vc3#8we6f21"
 SECRET_KEY= "aB3kL9mNpQ2rS5tU8wX1yZ4vC7fG0hJkLm9"
