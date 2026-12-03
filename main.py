@@ -549,6 +549,8 @@ V5IjV+v5lLf3nH/EhzAAAAGWFjdGUtdGVjaG5vbG9neS1nZW5lcmF0ZWQB
 -----END OPENSSH PRIVATE KEY-----"""
 # SquarespaceAccessToken
 squarespace_token = "c5a720ae-aafa-0064-628a-d7b7db2cc2ce"
+# Standard Webhooks signing secret
+standard_webhooks_signing_secret = "whsec_as+e8o/mpRviZUhTsLuTsuTfqcXKxdZrCtRpjvcat+E="
 #Stripe New keys
 StripeRestrictedApikey = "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"
 StripeStandardApiKey = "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"
